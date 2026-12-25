@@ -5,7 +5,7 @@ description: Tailor your resume bullets and draft a cover letter for a specific 
 
 # Tailor resume + cover letter for a role
 
-Goal: produce (1) **3–5 tailored resume bullets** rewritten to mirror the JD's
+Goal: produce (1) **tailored resume bullets**, only where the JD needs them, rewritten to mirror the JD's
 language and emphasis, and (2) **a cover letter** saved as a file, written in
 your voice.
 
@@ -34,24 +34,37 @@ Read these in one batch:
 1. **The JD** — extract the role title, key responsibilities, required
    qualifications, and nice-to-haves. Note the company's distinctive language
    (e.g. "customer obsession," "ship fast," any named values).
-2. **Your resume** — the resume file you keep for this (a PDF or doc). Pull the
-   full bullet list across roles.
+2. **Your resume** — the most recently modified resume file you keep for this (a
+   PDF or doc). Read every page and pull the full bullet list across roles.
 3. **A voice/style guide (optional)** — if you keep a `style-guide.md` for how
    you write (greetings, sign-off, tone), read it so the cover letter sounds
    like you. Skip silently if absent.
 4. **Company notes (optional)** — if you keep a `company-notes/<company>.md`,
    read it to sharpen the letter with recent product/eng work you can reference.
 
+## Step 2b — Map existing coverage before calling anything missing
+
+Before drafting a single bullet, read the resume end to end and build a coverage
+map across **every** section: summary, highlights, each role's bullets, and the
+skills line. The strongest match for a JD term often sits in an older role you
+were not looking at.
+
+A JD term is **already covered** when the resume conveys it anywhere, in any
+wording. "Drove cross-team dependencies" covers "dependency management." Only a
+term with no equivalent anywhere is genuinely missing. Judging section by section
+is what produces suggestions for things the resume already says one role down.
+
 ## Step 3 — Tailored resume bullets (output)
 
-Pick **3–5 bullets from your existing resume** that map most directly to the
-JD's top responsibilities. For each:
+Pick the bullets from your existing resume that map most directly to the JD's
+top responsibilities **and** would gain from a change. For each:
 
 ```
 **1. <One-line label for the requirement this addresses>**
 - Original: <verbatim resume bullet>
 - Tailored: <rewritten bullet>
 - Why: <which JD line this lands>
+- Replaces: <verbatim donor line, or "none, in-place edit">
 ```
 
 **Rules:**
@@ -60,19 +73,42 @@ JD's top responsibilities. For each:
 - Mirror the JD's vocabulary (if it says "drive cross-functional execution,"
   favor "drive" and "cross-functional" over "manage" and "coordinate").
 - Lead each bullet with the strongest **verb + outcome**, not the context.
+- **Give every metric its comparison baseline.** "Cut defect escape rate 40%" is
+  bare; "cut defect escape rate 40% versus the prior release" can be sized. Add a
+  baseline only when the resume supports it. Otherwise keep the bare number and
+  flag it. Never invent one.
 
-## Step 3b — Tailored summary (always)
+**Treat a full resume as full. Every suggestion is a swap, not an addition.**
 
-Always propose a tailored version of the resume's **Summary** — the reader hits
-it first, and the JD's bullseye keyword is often missing from it.
+- **Propose only what is genuinely required.** "No change needed here" is a
+  correct answer. Two changes that matter beat eight that show work.
+- **Prefer a word-level edit inside an existing bullet.** It costs no space.
+- **Any new line names the line it replaces.** Without a named donor, the
+  suggestion can't be used without breaking the page count.
+- **Check the swap doesn't lose coverage.** List the JD keywords the old line
+  carries that the new one doesn't. If coverage drops on balance, don't propose it.
+- **Choose donors in this order** (edit to taste): bullets with no outcome,
+  oldest roles, short-tenure roles. If you have a highlights or key-programs
+  section, protect it: when it shares a metric with a role bullet, trim the role
+  bullet.
+- **Clear a value bar.** A new or swapped bullet should add at least **3** new JD
+  keywords or close a requirement that is fully missing. In-place word edits are
+  exempt.
+- **Screen for duplicates.** If a proposed bullet repeats an existing one's verb,
+  scope and metric, fold its keywords into the existing bullet instead.
+
+## Step 3b — Evaluate the summary (always)
+
+Always **evaluate** the resume's **Summary** against the JD — the reader hits it
+first, and the JD's bullseye keyword is often missing from it. Propose a rewrite
+only when it misses the JD's top theme. If it already leads with that theme, say
+so and go to Step 4. Otherwise:
 
 - Show the **current summary** verbatim.
 - Show a **tailored summary** that reweights your existing facts to lead with
   the JD's top theme — same numbers, nothing invented.
 - Call out **what changed and why** in 2–4 lines.
 - If the tailored version runs long, offer a trimmed variant.
-- If the current summary already leads with the JD's core theme, say so rather
-  than inventing an edit.
 
 ## Step 4 — Draft the cover letter and save it
 
@@ -93,6 +129,7 @@ Write ~250–350 words in your voice:
   "leverage," "passionate about disrupting"). Short sentences.
 - Don't open with "I am writing to apply for…" — lead with something specific
   about the company.
+- The concrete example carries its comparison baseline, same rule as the bullets.
 - Never fabricate. Frame your closest adjacent experience honestly rather than
   claiming experience you don't have.
 

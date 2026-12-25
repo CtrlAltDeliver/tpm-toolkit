@@ -13,9 +13,9 @@ A bunch of varied tools in my arsenal, one helps me gather company context and p
 | Tool | What it does | Status |
 |------|--------------|--------|
 | **[score](skills/score/SKILL.md)** | Scores a single job posting 1–5 against a fitment rubric and returns a Worth-Applying / Valid verdict. A fast gut-check before you spend time on a role. | Runnable skill |
-| **[tailor](skills/tailor/SKILL.md)** | Picks the resume bullets that map to a JD, rewrites them in the JD's language (no fabrication), and drafts a cover letter in your voice. | Runnable skill |
+| **[tailor](skills/tailor/SKILL.md)** | Checks what your whole resume already covers, rewrites only the bullets a JD needs (as swaps, so length holds, with no fabrication), and drafts a cover letter in your voice. | Runnable skill |
 | **[companyresearch](skills/companyresearch/SKILL.md)** | Deep-researches a company you're interviewing with — strategy, priorities, what the role signals, culture and interview patterns — and writes an "ideal candidate profile" you use as a filter for which of your stories to lead with. Feeds interview-prep. | Runnable skill |
-| **[interview-prep](skills/interview-prep/SKILL.md)** | A realistic, interviewer-aware mock interview — figures out who's interviewing you and reshapes the round, asks cold, coaches after, checks headline-before-STAR, and tracks your weaknesses across sessions so prep compounds. | Runnable skill |
+| **[interview-prep](skills/interview-prep/SKILL.md)** | A realistic, interviewer-aware mock interview — figures out who's interviewing you and reshapes the round, asks cold, coaches after, checks headline-before-STAR, runs system design rounds, and tracks your weaknesses across sessions so prep compounds. | Runnable skill |
 | **[referrals](skills/referrals/README.md)** | *Design note only.* How to find who in your network can refer you and gauge warmth from message metadata — without opening profiles, quoting messages, or acting on your behalf. | Concept writeup |
 
 An interactive index of the tools is in [`index.html`](index.html) — open it in a browser for a browsable view with copy-able commands.

@@ -141,7 +141,7 @@ const tools = [
     name: "Tailor",
     tagline: "Tailored resume bullets + a cover letter for a specific role.",
     command: "/tailor <Company>",
-    description: "Reads the JD for a role, picks 3–5 of your existing resume bullets that map to its top asks, and rewrites them to mirror the JD's language — without fabricating anything. Also proposes a re-weighted summary line and drafts a cover letter in your voice, saved as a file. Shares the same fitment logic as Score, and flags honest resume-to-JD gaps to prep for in an interview.",
+    description: "Reads the JD for a role, maps what your whole resume already covers, then rewrites only the bullets that need it to mirror the JD's language — without fabricating anything. Every change is a swap that names the line it replaces, so your page count holds. Also checks your summary against the JD's top theme and drafts a cover letter in your voice, saved as a file. Shares the same fitment logic as Score, and flags honest resume-to-JD gaps to prep for in an interview.",
     when: "When you've decided a role is worth applying to and you're ready to prepare the actual materials.",
     examples: [
       "/tailor Acme",
@@ -167,7 +167,7 @@ const tools = [
     name: "Interview prep",
     tagline: "A realistic, interviewer-aware mock interview that gets better across sessions.",
     command: "/interview-prep <Company>",
-    description: "Runs a mock interview that feels like the real thing. First it figures out WHO is interviewing you — recruiter, hiring manager, or peer — and reshapes the whole round to match, because the question set for each is completely different. Then it asks questions cold, one at a time, with no hints or steers (a real interviewer gives you none), and coaches only after each answer. It checks that every behavioral answer opens with a one-line headline before STAR, cross-references your answers against your own story bank, and tracks recurring weaknesses across sessions so prep actually compounds instead of resetting each time. Pulls from four inputs you own: your story bank, your company research, your notes from past sessions, and your own question bank.",
+    description: "Runs a mock interview that feels like the real thing. First it figures out WHO is interviewing you — recruiter, hiring manager, or peer — and reshapes the whole round to match, because the question set for each is completely different. Then it asks questions cold, one at a time, with no hints or steers (a real interviewer gives you none), and coaches only after each answer. It checks that every behavioral answer opens with a one-line headline before STAR, probes ten story dimensions, runs system design rounds with their own scoring, cross-references your answers against your own story bank, and tracks recurring weaknesses across sessions so prep actually compounds instead of resetting each time. Pulls from four inputs you own: your story bank, your company research, your notes from past sessions, and your own question bank.",
     when: "Before any interview round. Point it at your own story bank and company research and run 4–6 questions cold, then read the feedback and drill the gaps it flags.",
     examples: [
       "/interview-prep Acme",
